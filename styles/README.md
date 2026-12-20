@@ -27,4 +27,3 @@
 
 Each component file is self-contained (HTML + CSS + JS in one file, no dependencies). Open in any browser.
 
-Inspired by https://liquidglass.onemorethink.dev/docs — clean-room recreation, own code and words.
