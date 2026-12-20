@@ -14,8 +14,8 @@ Two fluid, living buttons built with WebGL2. Move closer and the tendrils sense 
 
 | Button | Live demo |
 | --- | --- |
-| 🖤 Venom Button | https://abin41.github.io/Button-and-animations/venom/ |
-| 💚 Doomsday Button | https://abin41.github.io/Button-and-animations/dooms-button/ |
+| 🖤 Venom Button | https://abin41.github.io/glassy-animation/venom/ |
+| 💚 Doomsday Button | https://abin41.github.io/glassy-animation/dooms-button/ |
 
 - **Venom Button** — a realistic fluid symbiote button, glossy wet-black body on a light stage.
 - **Doomsday Button** — a liquid metal & arcane emerald variant, dark stage with a glowing emerald aura.
@@ -26,7 +26,7 @@ Two fluid, living buttons built with WebGL2. Move closer and the tendrils sense 
 
 QUARTZ is a set of 9 smoked optical glass micro-interactions. Liquid glass pills morph, fuse and unfurl on a 2D signed-distance-field engine (smooth-minimum blending + Marching Squares contour tracing), drawn on canvas as zero-dependency Web Components.
 
-**[▶ Live showcase — all 9 together](https://abin41.github.io/Button-and-animations/animations/)**
+**[▶ Live showcase — all 9 together](https://abin41.github.io/glassy-animation/animations/)**
 
 | Component | What it does |
 | --- | --- |
@@ -53,7 +53,7 @@ Click a pill to trigger it, or call `play()` / `reset()` on the element. Set `--
 
 CRYSTAL is a set of 16 interactive liquid glass components (8 tactile + 8 Web UI) rendered with real WebGL Snell ray-traced refraction through the `<liquid-glass>` element — zero CSS `backdrop-filter: blur()`, crystal-clear interiors at 60 FPS.
 
-**[▶ Live showcase — all 16 together](https://abin41.github.io/Button-and-animations/crystal/)**
+**[▶ Live showcase — all 16 together](https://abin41.github.io/glassy-animation/crystal/)**
 
 | Component | Type | Folder |
 | --- | --- | --- |
@@ -90,7 +90,7 @@ Tune each surface with `--glass-*` tokens (`--glass-dome`, `--glass-ior`, `--gla
 
 Styles is a set of 21 standalone Liquid Glass components on a full black theme — clear specular glass controls with spring motion, built with plain HTML, CSS and JavaScript. No dependencies, no build step.
 
-**[▶ Live showcase — all 21 together](https://abin41.github.io/Button-and-animations/styles/preview.html)**
+**[▶ Live showcase — all 21 together](https://abin41.github.io/glassy-animation/styles/preview.html)**
 
 All 21 preview together in one self-contained page: `styles/preview.html`. Each component also lives in its own folder under `styles/`, as a single self-contained HTML file (HTML + CSS + JS in one file) — open it in any browser, or copy it into your own page:
 
@@ -131,7 +131,7 @@ Then visit `/venom/`, `/dooms-button/`, `/animations/`, `/crystal/` or `/styles/
 ## Project structure
 
 ```text
-Button-and-animations/
+glassy-animation/
 ├── venom/                  # Venom Button (index.html, style.css, script.js)
 ├── dooms-button/           # Doomsday Button (index.html, style.css, script.js)
 ├── animations/             # QUARTZ smoked-glass micro-interactions
