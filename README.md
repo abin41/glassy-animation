@@ -86,6 +86,38 @@ All 16 preview together in one self-contained page: `crystal/index.html` — a s
 Tune each surface with `--glass-*` tokens (`--glass-dome`, `--glass-ior`, `--glass-frost`, `--glass-chroma`, …). Keep `--glass-frost: 0` for crystal clarity.
 
 
+## Styles — Liquid Glass (Black Theme)
+
+Styles is a set of 21 standalone Liquid Glass components on a full black theme — clear specular glass controls with spring motion, built with plain HTML, CSS and JavaScript. No dependencies, no build step.
+
+**[▶ Live showcase — all 21 together](https://abin41.github.io/Button-and-animations/styles/preview.html)**
+
+All 21 preview together in one self-contained page: `styles/preview.html`. Each component also lives in its own folder under `styles/`, as a single self-contained HTML file (HTML + CSS + JS in one file) — open it in any browser, or copy it into your own page:
+
+| Component | Folder |
+| --- | --- |
+| Button | `styles/button/` |
+| Action Button | `styles/action-button/` |
+| Tabs | `styles/tabs/` |
+| Badge | `styles/badge/` |
+| Slide to Confirm | `styles/slide-to-confirm/` |
+| Card | `styles/card/` |
+| Range Slider | `styles/range-slider/` |
+| Switch | `styles/switch/` |
+| Checkbox | `styles/checkbox/` |
+| Select | `styles/select/` |
+| Button Group | `styles/button-group/` |
+| Dropdown Menu | `styles/dropdown-menu/` |
+| Popover | `styles/popover/` |
+| Menu | `styles/menu/` |
+| Search | `styles/search/` |
+| Input | `styles/input/` |
+| Dialog | `styles/dialog/` |
+| Accordion | `styles/accordion/` |
+| Toast | `styles/toast/` |
+| Date Reel | `styles/date-reel/` |
+| Sweep Page | `styles/sweep-page/` |
+
 ## Run locally
 
 Open any `index.html` in a browser, or serve the repo:
@@ -94,7 +126,7 @@ Open any `index.html` in a browser, or serve the repo:
 npx serve .
 ```
 
-Then visit `/venom/`, `/dooms-button/`, `/animations/` or `/crystal/`.
+Then visit `/venom/`, `/dooms-button/`, `/animations/`, `/crystal/` or `/styles/preview.html`.
 
 ## Project structure
 
@@ -124,6 +156,14 @@ Button-and-animations/
 │   ├── liveswitch/  airdrop/  vault/  compass/  upload/
 │   ├── radial/  undo/  navbar/  dropdown/  slider/
 │   └── stepper/  spotlight/  stack/  input/  toast/
+├── styles/                 # Liquid Glass black-theme components
+│   ├── preview.html        # Full preview — all 21 components in one HTML file
+│   ├── button/             # Each component's source (21 folders)
+│   ├── action-button/  tabs/  badge/  slide-to-confirm/
+│   ├── card/  range-slider/  switch/  checkbox/  select/
+│   ├── button-group/  dropdown-menu/  popover/  menu/
+│   ├── search/  input/  dialog/  accordion/  toast/
+│   └── date-reel/  sweep-page/
 ├── signature.svg
 ├── LICENSE
 └── README.md
